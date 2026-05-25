@@ -1,22 +1,22 @@
-using LogiTrack.Models;
+using LogisticsManagementAPI.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Caching.Memory;
 using System.Diagnostics;
 
-namespace LogiTrack.Controllers
+namespace LogisticsManagementAPI.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
     [Authorize]
     public class InventoryController : ControllerBase
     {
-        private readonly LogiTrackContext _context;
+        private readonly LogisticsManagementContext _context;
         private readonly IMemoryCache _cache;
 
         public InventoryController(
-            LogiTrackContext context,
+            LogisticsManagementContext context,
             IMemoryCache cache)
         {
             _context = context;

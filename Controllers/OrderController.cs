@@ -1,19 +1,19 @@
-using LogiTrack.Models;
+using LogisticsManagementAPI.Models;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using System.Diagnostics;
 
-namespace LogiTrack.Controllers
+namespace LogisticsManagementAPI.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
     [Authorize]
     public class OrdersController : ControllerBase
     {
-        private readonly LogiTrackContext _context;
+        private readonly LogisticsManagementContext _context;
 
-        public OrdersController(LogiTrackContext context)
+        public OrdersController(LogisticsManagementContext context)
         {
             _context = context;
         }

@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace LogiTrack.Models
+namespace LogisticsManagementAPI.Models
 {
     public class Order
     {

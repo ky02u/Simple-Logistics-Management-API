@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Identity;
 
-namespace LogiTrack.Models
+namespace LogisticsManagementAPI.Models
 {
     public class ApplicationUser : IdentityUser
     {

@@ -1,4 +1,4 @@
-namespace LogiTrack.Models
+namespace LogisticsManagementAPI.Models
 {
     public class LoginModel
     {

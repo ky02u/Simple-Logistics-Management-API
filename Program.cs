@@ -1,6 +1,6 @@
 using System.Text;
-using LogiTrack;
-using LogiTrack.Models;
+using LogisticsManagementAPI;
+using LogisticsManagementAPI.Models;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
@@ -9,15 +9,15 @@ using Microsoft.IdentityModel.Tokens;
 var builder = WebApplication.CreateBuilder(args);
 
 // Database
-builder.Services.AddDbContext<LogiTrackContext>(options =>
-    options.UseSqlite("Data Source=logitrack.db"));
+builder.Services.AddDbContext<LogisticsManagementContext>(options =>
+    options.UseSqlite("Data Source=logisticsmanagement.db"));
 
 // Memory Cache
 builder.Services.AddMemoryCache();
 
 // Identity
 builder.Services.AddIdentity<ApplicationUser, IdentityRole>()
-    .AddEntityFrameworkStores<LogiTrackContext>()
+    .AddEntityFrameworkStores<LogisticsManagementContext>()
     .AddDefaultTokenProviders();
 
 // JWT Authentication
